@@ -1,32 +1,44 @@
-# React + TypeScript + Vite
+# BriefReady
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Turn vague client requests into honest, evidence-backed project briefs—without hallucinating details.**
 
-Currently, two official plugins are available:
+Freelancers and agencies constantly receive ambiguous messages like *"Build a modern website quickly."* Traditional AI tools often guess missing details, creating scope creep before a project even begins. **BriefReady** enforces a strict **never-invent rule**: only explicitly stated facts enter the brief, vague wording is flagged, and missing decisions stay clearly marked as **"To be confirmed."**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Evidence-Backed Split View:** Displays the original client message on the left with inline highlights (**Confirmed** vs. **Unclear**) alongside structured status cards on the right.
+* **Request Clarity Meter:** Visual breakdown of Confirmed facts, Unclear wording, and Missing decisions at a glance.
+* **Zero-Hallucination Draft Brief:** Generates an editable project brief strictly from confirmed details—unconfirmed scope is never assumed.
+* **Deliverables Checklist:** Interactive checklist built exclusively from confirmed deliverables.
+* **Prioritised Client Questions:** Automatically ranks follow-up questions into **High**, **Medium**, and **Low** priority, explaining *why* each question is being asked.
+* **10 One-Click Sample Requests:** Built-in real-world presets covering vague, partial, and edge-case client messages for instant testing.
+* **Multi-Format Exports:** One-click copy for Brief, Checklist, and Questions, plus **Save PDF**, **Export `.txt`**, and **Export `.md`**.
+* **Light & Dark Mode:** Clean, responsive interface built for desktop and mobile.
+* **100% Browser-Based:** Runs locally with a deterministic rule engine—no API keys or external backend required.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Tech Stack
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+* **Frontend:** React + TypeScript
+* **Build Tool:** Vite
+* **Styling:** Tailwind CSS v4
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+---
+
+## Getting Started
+
+Make sure you have **Node.js** installed, then run:
+
+```bash
+# 1. Clone the repository
+git clone <your-repo-url>
+cd BriefReady
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the development server
+npm run dev
